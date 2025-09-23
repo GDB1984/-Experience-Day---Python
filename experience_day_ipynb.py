@@ -11,6 +11,10 @@ raio = 8
 area = 3.14 * (raio ** 2)
 print("A área do círculo é:", area)
 
+raio = 6
+area = 3.14 * (raio**2)
+print("A área do círculo é: ", area)
+
 import math
 
 raio = 5
@@ -18,8 +22,19 @@ area = math.pi * (raio ** 2)
 print("A área do círculo é:", area)
 
 import math
+raio = 7
+area = math.pi * (raio ** 2)
+print("A área do círculo é:", area)
+
+import math
 
 raio = float(input("Digite o valor do raio: "))
+area = math.pi * (raio ** 2)
+print("A área do círculo é:", area)
+
+import math
+
+raio = float(input("Digite o valor do raio:"))
 area = math.pi * (raio ** 2)
 print("A área do círculo é:", area)
 
@@ -37,16 +52,18 @@ import matplotlib.pyplot as plt
 def calcular_area_circulo(r):
     return math.pi * (r ** 2)
 
+# Cerquilha é utilizada para comentários
 # Entrada de dados
+
 raio = float(input("Digite o raio da círculo: "))
 
 # Cálculo da área
 area = calcular_area_circulo(raio)
-print(f"A área da círculo de raio {raio} é: {area:.2f}")
+print(f"A área do círculo de raio {raio} é: {area:.2f}")
 
 # Plotando a circunferência
 fig, ax = plt.subplots()
-circ = plt.Circle((0, 0), raio, fill=False, color="blue", linewidth=2, label=f"Raio = {raio}")
+circ = plt.Circle((0, 0), raio, fill=False, color="red", linewidth=2, label=f"Raio = {raio}")
 ax.add_artist(circ)
 
 # Ajustando limites do gráfico
